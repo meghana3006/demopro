@@ -1,0 +1,3 @@
+hello in sample file
+line two
+line three
